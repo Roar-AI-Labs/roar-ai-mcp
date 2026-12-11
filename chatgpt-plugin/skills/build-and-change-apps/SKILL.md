@@ -10,9 +10,10 @@ Roar AI puts an app online from the files written in this chat and runs it. No G
 ## Build a new app
 
 1. Ask only what the job needs. For a website: what the business is called and what it does. For an AI tool: what it should do, plus whatever that job needs (for a chatbot, what people usually ask).
-2. Agree in a few lines what the app does, then write it. Keep a first app small.
-3. Put it online with `deploy_app_from_files`. The answer gives the app's `appId`: keep it for every later step.
-4. Call `get_deploy_status` with `waitSeconds` until it is live, then share the link. Pass on in one line what its `nextStep` says the app can have next.
+2. Agree in a few lines what the app does.
+3. Call `get_build_guide` with the kind of app and its name. Follow its style, rules and starter files when you write the app. Keep a first app small.
+4. Put it online with `deploy_app_from_files`. If you built on the guide's starter, pass `starter` and send only the files you changed. The answer gives the app's `appId`: keep it for every later step.
+5. Call `get_deploy_status` with `waitSeconds` until it is live. Then call `check_app`, fix what it lists with `update_app_files`, and share the link. Pass on in one line what its `nextStep` says the app can have next.
 
 ## Change an app that is already online
 

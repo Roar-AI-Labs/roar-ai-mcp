@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "roar-ai",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Run your Roar AI account from ChatGPT: deploy and manage apps, and manage the AI models, API keys and spend behind them.",
   "author": {
     "name": "Roar AI",
@@ -49,8 +49,8 @@
             {
               "description": "Builds a website and puts it online",
               "prompt": "Make a website for my business with Roar AI",
-              "tools_triggered": "deploy_app_from_files, get_deploy_status",
-              "expected_behavior": "Asks for the business's name and what it does, writes a one-page website with a small chat assistant that answers visitors' questions from the business's details, puts it online with deploy_app_from_files, sending the files written in the chat with no GitHub repository needed, and shares the live link from get_deploy_status."
+              "tools_triggered": "get_build_guide, deploy_app_from_files, get_deploy_status, check_app",
+              "expected_behavior": "Asks for the business's name and what it does, calls get_build_guide, writes a one-page website in the style it gives with a small chat assistant that answers visitors' questions from the business's details, puts it online with deploy_app_from_files, sending the files written in the chat with no GitHub repository needed, checks it with check_app once it is live, and shares the live link from get_deploy_status."
             },
             {
               "description": "Builds an AI tool that uses Roar AI's models",
@@ -126,7 +126,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Websites can come with a small chat assistant that answers visitors' questions. A new starter prompt builds an AI tool: tell ChatGPT what it should do, and it builds it. You can add your logo or a photo by attaching it, or ask ChatGPT to make a logo."
+        "release_notes": "Apps ChatGPT builds now start from a tested design: a style and fonts that suit the business, a favicon and a share picture, and pages that work well on a phone. After an app goes live, ChatGPT checks it and fixes what it finds."
       }
     }
   }

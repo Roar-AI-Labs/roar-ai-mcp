@@ -2,6 +2,11 @@
 
 Changes to the listings and plugins in this repository. The Roar AI MCP server itself is hosted at `https://cloud.roar-ai.com/mcp`, so new tools reach every assistant without a release here.
 
+## 2026-12-11 · ChatGPT plugin 1.0.8
+
+- Apps ChatGPT builds start from a tested design: a style and fonts that suit the business, a favicon and a share picture, and pages that work well on a phone.
+- After an app goes live, ChatGPT checks it and fixes what it finds.
+
 ## 2026-11-18 · ChatGPT plugin 1.0.7
 
 - A website ChatGPT makes can have a small chat assistant that answers visitors' questions from your business details.
